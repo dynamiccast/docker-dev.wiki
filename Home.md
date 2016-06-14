@@ -13,6 +13,7 @@ The first step will be to [have dedicated docker compose.yml for development](ht
 After this you will be all set to enjoy you new docker development containers. Here is a bunch of thing you can do now : 
 
 - [Open more ports](https://github.com/dynamiccast/docker-dev/wiki/Open-more-ports)
+- [Give a name to your containers](https://github.com/dynamiccast/docker-dev/wiki/Give-names-to-your-containers)
 
 Troubleshoot:
 
