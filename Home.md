@@ -7,3 +7,5 @@ First, you will need your application to be packaged in docker images (see https
 
 The wiki also assumes [docker-compose](https://docs.docker.com/compose/) is used to orchestrate the launch of your containers.
 
+
+The first step will be to [ha dedicated docker compose.yml for development](https://github.com/dynamiccast/docker-dev/wiki/Have-a-dedicated-docker-compose.yml-for-development).
