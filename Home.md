@@ -9,3 +9,7 @@ The wiki also assumes [docker-compose](https://docs.docker.com/compose/) is used
 
 
 The first step will be to [ha dedicated docker compose.yml for development](https://github.com/dynamiccast/docker-dev/wiki/Have-a-dedicated-docker-compose.yml-for-development).
+
+After this you will be all set to enjoy you new docker development containers. Here is a bunch of thing you can do now : 
+
+- [Open more ports](https://github.com/dynamiccast/docker-dev/wiki/Open-more-ports)
