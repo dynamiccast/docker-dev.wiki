@@ -6,4 +6,4 @@ Just add a new port configuration for your service in **docker-compose-dev.yml**
 
 More generally, you can really add any special configuration in this file.
 
-If you are looking for even more flexibility, take a look at this page: [Access your services on localhost](https://github.com/dynamiccast/docker-dev/wiki/Access-your-services-on-localhost)
+If you are looking for even more network flexibility, take a look at this page: [Access your services on localhost](https://github.com/dynamiccast/docker-dev/wiki/Access-your-services-on-localhost)
