@@ -5,3 +5,5 @@ Let's say you have a database. In production you will not open it to the outside
 Just add a new port configuration for your service in **docker-compose-dev.yml**.
 
 More generally, you can really add any special configuration in this file.
+
+If you are looking for even more flexibility, take a look at this page: [Access your services on localhost](https://github.com/dynamiccast/docker-dev/wiki/Access-your-services-on-localhost)
