@@ -20,3 +20,4 @@ After this you will be all set to enjoy you new docker development containers. H
 Troubleshoot:
 
 - [I have files owned by root in my work directory](https://github.com/dynamiccast/docker-dev/wiki/I-have-files-owned-by-root-in-my-work-directory)
+- [https://github.com/dynamiccast/docker-dev/wiki/My-containers-keep-restarting-when-something-is-wrong](My containers keep restarting when something is wrong)
