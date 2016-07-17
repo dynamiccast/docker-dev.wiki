@@ -15,6 +15,7 @@ After this you will be all set to enjoy you new docker development containers. H
 - [Open more ports](https://github.com/dynamiccast/docker-dev/wiki/Open-more-ports)
 - [Give a name to your containers](https://github.com/dynamiccast/docker-dev/wiki/Give-names-to-your-containers)
 - [Access your services on localhost](https://github.com/dynamiccast/docker-dev/wiki/Access-your-services-on-localhost)
+- [Mix services in development containers and regular applications running on host](https://github.com/dynamiccast/docker-dev/wiki/Mix-services-in-development-containers-and-regular-applications-running-on-host)
 
 Troubleshoot:
 
